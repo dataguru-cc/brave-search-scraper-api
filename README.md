@@ -44,7 +44,7 @@ Run a Brave Search web query and get the organic results with titles, links, sni
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/brave/search`
 - Price: $0.0022 per successful request ($2.20 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/brave-web-search/
 - Documentation: https://dataguru.cc/documentation/brave-web-search/
 
